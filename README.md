@@ -1,4 +1,4 @@
-# OpenBind Blind Challenge 1: Bidning prediction workflow (Zika NS2B-NS3 protease)
+# OpenBind Blind Challenge 1: Binding prediction workflow (Zika NS2B-NS3 protease)
 
 ## Introduction
 
